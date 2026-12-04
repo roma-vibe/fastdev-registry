@@ -409,7 +409,7 @@
       "id": "rust-mvp",
       "repo": "/Users/roman/Documents/fastDev-library/skeletons/rust-mvp",
       "name": "rust+mvp",
-      "description": "A factory of small products: one repository, one Rust build folder and one process serve many projects, each with its own host, database, secrets and design. Every project has server-rendered public pages in several languages, sign-ups, demand metrics, a launch console, uploads, background jobs, an AI gateway with a spend cap, 21 shared modules to switch on (payments, teams, forms, records, reports and more) and MCP access for agents. A project that succeeds leaves with one command as a repository of its own.",
+      "description": "A factory of small products: one repository, one Rust build folder and one process serve many projects, each with its own host, database, secrets and design. Every project has server-rendered public pages in several languages, sign-ups, demand metrics, a launch console, uploads, background jobs, an AI gateway with a spend cap, 22 shared modules to switch on (payments, teams, forms, records, reports and more) and MCP access for agents. A project that succeeds leaves with one command as a repository of its own.",
       "category": "web",
       "languages": [
         "rust",
@@ -444,14 +444,14 @@
         "Vitest 5",
         "Node.js 24+"
       ],
-      "latest": "2.1.1",
+      "latest": "2.2.0",
       "forkedFrom": {
         "id": "rust-vue-bridges",
         "version": "1.2.0"
       },
       "translations": {
         "ru": {
-          "A factory of small products: one repository, one Rust build folder and one process serve many projects, each with its own host, database, secrets and design. Every project has server-rendered public pages in several languages, sign-ups, demand metrics, a launch console, uploads, background jobs, an AI gateway with a spend cap, 21 shared modules to switch on (payments, teams, forms, records, reports and more) and MCP access for agents. A project that succeeds leaves with one command as a repository of its own.": "Фабрика небольших продуктов: один репозиторий, одна папка сборки Rust и один процесс обслуживают много проектов, у каждого свой адрес, база, секреты и дизайн. В каждом проекте есть публичные страницы с серверным рендерингом на нескольких языках, заявки, метрики спроса, админка запуска, загрузка файлов, фоновые задачи, шлюз ИИ с пределом расходов, 21 общий модуль, который включается по необходимости (платежи, команды, формы, таблицы, отчёты и другие), и доступ агентов через MCP. Успешный проект одной командой отделяется в самостоятельный репозиторий.",
+          "A factory of small products: one repository, one Rust build folder and one process serve many projects, each with its own host, database, secrets and design. Every project has server-rendered public pages in several languages, sign-ups, demand metrics, a launch console, uploads, background jobs, an AI gateway with a spend cap, 22 shared modules to switch on (payments, teams, forms, records, reports and more) and MCP access for agents. A project that succeeds leaves with one command as a repository of its own.": "Фабрика небольших продуктов: один репозиторий, одна папка сборки Rust и один процесс обслуживают много проектов, у каждого свой адрес, база, секреты и дизайн. В каждом проекте есть публичные страницы с серверным рендерингом на нескольких языках, заявки, метрики спроса, админка запуска, загрузка файлов, фоновые задачи, шлюз ИИ с пределом расходов, 22 общих модуля, которые включаются по необходимости (платежи, команды, формы, таблицы, отчёты и другие), и доступ агентов через MCP. Успешный проект одной командой отделяется в самостоятельный репозиторий.",
           "rust+mvp": "rust+mvp"
         }
       }
